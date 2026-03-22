@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+一枚正在不断探索的 Go 开发，具备按规范线完整开发上小型 Web 项目的能力
+
+我知道你很想在这找到一些很🐂🍺的项目，可惜我暂时还没有（对比周围的人，我还是太菜了）
+
+我现在最能吹的是为 Kitex 贡献了一种负载均衡算法 https://github.com/cloudwego/kitex/pull/1199
+
+了解我，可以看这篇博客 [编程十年：那些人，那些事，那些瞬间](https://nickxu.me/post/from-hello-world-to-tencent)
+
+我会有能拿得出手的个人项目的，就像 iyear 和 daidr 一样👀
+
 <!--
 **nickxudotme/nickxudotme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
